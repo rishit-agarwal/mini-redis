@@ -49,7 +49,7 @@ cd MiniRedis
 Try:
 
 ```redis
-SET name Rishit
+SET name user
 GET name
 EXISTS name
 SET otp 1234 EX 10
